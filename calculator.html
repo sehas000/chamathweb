@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calorie & Nutrition Calculator - GreenBite</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/calculator.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">🌱 GreenBite</div>
+        <nav>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="recipes.html">Recipes</a></li>
+                <li><a href="calculator.html" class="active">Calculator</a></li>
+                <li><a href="workout.html">Workouts</a></li>
+                <li><a href="mindfulness.html">Mindfulness</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
+            </ul>
+        </nav>
+        <div class="hamburger" id="hamburger">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="page-header calculator-header">
+            <h1>Calorie & Nutrition Calculator</h1>
+            <p>Understand your body's needs to achieve your wellness goals.</p>
+        </div>
+        
+        <div class="content-wrapper">
+            <section class="form-section">
+                <h2>Your Details</h2>
+                <form id="calorie-form">
+                    <label for="age">Age (15-80 years)</label>
+                    <input type="number" id="age" value="25" required>
+
+                    <label>Gender</label>
+                    <div class="gender-options">
+                        <input type="radio" name="gender" value="male" id="male" checked> <label for="male">Male</label>
+                        <input type="radio" name="gender" value="female" id="female"> <label for="female">Female</label>
+                    </div>
+
+                    <label for="height">Height (cm)</label>
+                    <input type="number" id="height" value="175" required>
+
+                    <label for="weight">Weight (kg)</label>
+                    <input type="number" id="weight" value="70" required>
+
+                    <label for="activity">Activity Level</label>
+                    <select id="activity">
+                        <option value="1.2">Sedentary</option>
+                        <option value="1.375">Lightly active</option>
+                        <option value="1.55" selected>Moderately active</option>
+                        <option value="1.725">Very active</option>
+                        <option value="1.9">Super active</option>
+                    </select>
+
+                    <button type="submit" class="btn btn-primary">Calculate My Needs</button>
+                </form>
+            </section>
+
+            <section class="result-section">
+                <h3>Your Results</h3>
+                <div id="results-placeholder">
+                    <p>Your calculated results will appear here.</p>
+                </div>
+                <div id="results-container" class="hidden">
+                    </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 GreenBite | All Rights Reserved</p>
+    </footer>
+
+    <script src="js/calculator.js"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mindfulness - GreenBite</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/mindfulness.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">🌱 GreenBite</div>
+        <nav>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="recipes.html">Recipes</a></li>
+                <li><a href="calculator.html">Calculator</a></li>
+                <li><a href="workout.html">Workouts</a></li>
+                <li><a href="mindfulness.html" class="active">Mindfulness</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
+            </ul>
+        </nav>
+        <div class="hamburger" id="hamburger">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="page-header mindfulness-header">
+            <h1>Mindfulness & Meditation</h1>
+            <p>Find your calm and improve your focus.</p>
+        </div>
+
+        <div class="accessibility-controls">
+            <button id="font-size-toggle" class="btn btn-secondary"><i class="fas fa-font"></i> Toggle Font Size</button>
+            <button id="motion-toggle" class="btn btn-secondary"><i class="fas fa-wind"></i> Reduce Motion</button>
+        </div>
+
+        <div class="content-wrapper">
+            <section class="form-section">
+                <h3><i class="fas fa-lungs"></i> Guided Breathing</h3>
+                <div class="breathing-circle" id="breathing-circle">
+                    <span>Breathe</span>
+                </div>
+                <p id="breathing-text">Follow the animation. Inhale as it grows, exhale as it shrinks.</p>
+                <div class="sound-control">
+                    <button id="sound-toggle-btn" class="btn btn-secondary"><i class="fas fa-volume-mute"></i> Toggle Sound</button>
+                </div>
+            </section>
+            
+            <section class="result-section">
+                <h3><i class="fas fa-stopwatch"></i> Session Timer</h3>
+                <div class="timer-modes">
+                    <button class="timer-mode-btn active" data-duration="300">5 Min</button>
+                    <button class="timer-mode-btn" data-duration="600">10 Min</button>
+                    <button class="timer-mode-btn" data-duration="1500">25 Min (Pomodoro)</button>
+                </div>
+                <div class="meditation-timer">
+                    <div class="timer-display">05:00</div>
+                    <div class="timer-controls">
+                        <button class="btn btn-primary" id="start-meditation"><i class="fas fa-play"></i> Start</button>
+                        <button class="btn btn-secondary" id="reset-meditation"><i class="fas fa-undo"></i> Reset</button>
+                    </div>
+                </div>
+                <hr>
+                <h3><i class="fas fa-history"></i> Session History</h3>
+                <p>Completed Sessions: <span id="session-count">0</span></p>
+                <ul id="session-history">
+                    </ul>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 GreenBite | All Rights Reserved</p>
+    </footer>
+    
+    <audio id="ambient-sound" loop src="ambient-sound.mp3"></audio>
+
+    <script src="js/mindfulness.js"></script>
+</body>
+</html>

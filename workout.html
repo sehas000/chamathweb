@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workout Generator - GreenBite</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/workout.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">🌱 GreenBite</div>
+        <nav>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="recipes.html">Recipes</a></li>
+                <li><a href="calculator.html">Calculator</a></li>
+                <li><a href="workout.html" class="active">Workouts</a></li>
+                <li><a href="mindfulness.html">Mindfulness</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
+            </ul>
+        </nav>
+        <div class="hamburger" id="hamburger">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="page-header workout-header">
+            <h1>Workout Generator</h1>
+            <p>Create a personalized workout plan in seconds.</p>
+        </div>
+
+        <div class="content-wrapper">
+            <section class="form-section">
+                <h2>Customize Your Workout</h2>
+                <form id="workout-form">
+                    <label for="bodyPart">Focus Area</label>
+                    <select id="bodyPart">
+                        <option value="fullbody">Full Body</option>
+                        <option value="upperbody">Upper Body</option>
+                        <option value="lowerbody">Lower Body</option>
+                    </select>
+
+                    <label for="equipment">Equipment</label>
+                    <select id="equipment">
+                        <option value="none">None (Bodyweight)</option>
+                        <option value="dumbbells">Dumbbells</option>
+                    </select>
+                    
+                    <label for="difficulty">Difficulty</label>
+                    <select id="difficulty">
+                        <option value="beginner">Beginner (3 exercises)</option>
+                        <option value="intermediate">Intermediate (4 exercises)</option>
+                        <option value="advanced">Advanced (5 exercises)</option>
+                    </select>
+
+                    <button type="submit" class="btn btn-primary">Generate Workout</button>
+                </form>
+            </section>
+            
+            <section class="result-section">
+                <h3>Your Custom Workout</h3>
+                <div id="workout-plan">
+                    <p>Your generated workout will appear here.</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 GreenBite | All Rights Reserved</p>
+    </footer>
+
+    <script src="js/workout.js"></script>
+</body>
+</html>

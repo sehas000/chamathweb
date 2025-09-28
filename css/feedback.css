@@ -1,0 +1,104 @@
+/* === PAGE HEADER === */
+.page-header {
+    color: var(--white-color);
+    text-align: center;
+    padding: 5rem 1rem;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    border-radius: 15px;
+    overflow: hidden;
+}
+.page-header::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0, 0, 0, 0.7); /* Increased darkness */
+    z-index: 1;
+}
+.page-header h1, .page-header p {
+    position: relative;
+    z-index: 2;
+}
+.page-header.feedback-header {
+    background-image: url('../image/licensed-image (7).jpeg');
+}
+
+/* === MAIN CONTENT WRAPPER & FORM === */
+.content-wrapper {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    background: var(--white-color);
+    border-radius: 15px;
+    box-shadow: var(--box-shadow);
+    overflow: hidden;
+    margin-top: 2rem;
+}
+.form-section, .result-section {
+    padding: 2rem;
+}
+.form-section {
+    background: #F0FDF4;
+}
+.form-section label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+input[type="text"], input[type="email"], textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* === MAP & FAQ === */
+.map-container iframe {
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    width: 100%;
+    height: 250px;
+}
+.faq-container {
+    margin-top: 2rem;
+}
+.accordion-item {
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    margin-bottom: 10px;
+    overflow: hidden;
+}
+.accordion-header {
+    width: 100%;
+    padding: 1rem;
+    background: #F9FAFB;
+    border: none;
+    text-align: left;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+.accordion-body {
+    padding: 0 1rem;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out, padding 0.3s ease;
+}
+.accordion-body.open {
+    padding: 1rem;
+    max-height: 200px;
+}
+
+/* === RESPONSIVE DESIGN === */
+@media (min-width: 768px) {
+    .content-wrapper {
+        grid-template-columns: 1fr 1fr;
+    }
+}
